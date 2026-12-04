@@ -1,4 +1,20 @@
-# BeamNG.Earth
+# BeamNG.Earth — Special French Map
+
+**Édition France en développement / France-focused development fork.**
+
+Ce dépôt concentre les adaptations locales de BeamNG.Earth sur le **territoire français** : routes, relief, bâtiments et occupation du sol. Le projet d’origine est [TecnaGamer/BeamNG.Earth](https://github.com/TecnaGamer/BeamNG.Earth) ; sa documentation est conservée ci-dessous.
+
+### Travaux France — mise à jour du 4 décembre 2026
+
+- Constitution d’une base géographique locale commune à BeamNG.drive et Forge Neo : OpenStreetMap, IGN BD TOPO, LiDAR HD, OCS GE et orthophotographies IGN/CRAIG.
+- Priorité au détail **natif réellement disponible pour chaque zone**, en conservant la date d’acquisition, la provenance, la classification et la précision documentée. Agrandir une image ou interpoler une grille n’ajoute pas de mesure.
+- Secteurs pilotes : Beaulieu à Saint-Étienne et l’A7 près de La Plaine. Des orthophotos CRAIG à **5 cm/pixel**, acquises en juin 2019, ont été téléchargées et leur résolution vérifiée pour le secteur A7 ; la couverture à 5 cm n’est pas nationale. Les images IGN plus récentes restent conservées pour comparer les changements.
+- Les rasters de terrain IGN disponibles pour ces essais ont une maille de **50 cm**. La résolution d’une orthophoto, la maille du terrain, la densité LiDAR et l’exactitude des altitudes sont des caractéristiques distinctes.
+- Les adaptations locales de lecture du terrain et du contexte géographique sont en cours de validation. Les données téléchargées restent dans le dépôt géographique local ; elles ne sont pas incluses dans ce dépôt de code.
+
+**État de validation :** ces acquisitions et contrôles de fichiers ne prouvent pas encore la correction des routes, collisions ou objets dans le jeu. Un essai réel dans BeamNG.drive reste nécessaire. Les fonctions décrites dans la documentation d’origine ci-dessous ne constituent pas une validation supplémentaire de cette édition France.
+
+---
 
 A 1:1 scale, streamed Earth for [BeamNG.drive](https://www.beamng.com/): drive anywhere on the
 planet on real elevation data and satellite imagery, with distance-based level of detail and the
