@@ -1,0 +1,8 @@
+requests>=2.32,<3
+numpy>=1.26,<3
+Pillow>=10,<13
+pyproj>=3.6,<4
+shapely>=2.0,<3
+rasterio>=1.4,<2
+laspy>=2.5,<3
+lazrs>=0.6,<1

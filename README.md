@@ -6,6 +6,8 @@ Ce dépôt concentre les adaptations locales de BeamNG.Earth sur le **territoire
 
 ### Travaux France — mise à jour du 4 décembre 2026
 
+Les outils d’acquisition, de vérification et de lecture sont disponibles dans [tools/france_geodata](tools/france_geodata/README.md), avec leur procédure Windows et 19 tests ciblés. Ils constituent la base géographique ; leur publication n’active pas à elle seule une nouvelle carte ou des textures dans le jeu.
+
 - Constitution d’une base géographique locale commune à BeamNG.drive et Forge Neo : OpenStreetMap, IGN BD TOPO, LiDAR HD, OCS GE et orthophotographies IGN/CRAIG.
 - Priorité au détail **natif réellement disponible pour chaque zone**, en conservant la date d’acquisition, la provenance, la classification et la précision documentée. Agrandir une image ou interpoler une grille n’ajoute pas de mesure.
 - Secteurs pilotes : Beaulieu à Saint-Étienne et l’A7 près de La Plaine. Des orthophotos CRAIG à **5 cm/pixel**, acquises en juin 2019, ont été téléchargées et leur résolution vérifiée pour le secteur A7 ; la couverture à 5 cm n’est pas nationale. Les images IGN plus récentes restent conservées pour comparer les changements.
